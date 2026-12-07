@@ -119,7 +119,7 @@ def needs_verification(db):
 
 
 HOURS_COLS = ["dataset_id", "name", "usable_as", "license_tier", "on_lab_storage", "train_hours", "eval_hours",
-              "unsplit_hours", "basis", "languages", "speakers_per_session", "domain", "recording_setup"]
+              "unsplit_hours", "basis", "license", "languages", "speakers_per_session", "domain", "recording_setup"]
 
 
 def _num(v):
@@ -208,10 +208,22 @@ def usable_hours(db):
         fmt = lambda x: "" if x is None else f"{x:.2f}"
         out.append({"dataset_id": d["dataset_id"], "name": d["name"], "usable_as": use, "license_tier": d["license_tier"],
                     "on_lab_storage": on_lab(d), "train_hours": fmt(train), "eval_hours": fmt(ev),
-                    "unsplit_hours": fmt(unsplit), "basis": basis, "languages": d["languages"],
+                    "unsplit_hours": fmt(unsplit), "basis": basis, "license": d["license_spdx"], "languages": d["languages"],
                     "speakers_per_session": d["speakers_per_session_reported"], "domain": d["domain"],
                     "recording_setup": d["recording_setup"]})
     return out
+
+
+LICENCE_LABEL = {
+    "LicenseRef-LDC-member-or-nonmember": "LDC user agreement",
+    "LicenseRef-custom-research-only": "Custom research-only agreement",
+    "LicenseRef-proprietary-restricted": "Proprietary agreement",
+    "LicenseRef-Singapore-Open-Data-1.0": "Singapore Open Data Licence 1.0",
+    "LicenseRef-other": "Other terms (see license_note)",
+    "none_stated": "None stated",
+    "conflicting": "Conflicting statements",
+    "unknown": "Unknown",
+}
 
 
 def usable_hours_md(rows, db):
@@ -248,7 +260,7 @@ def usable_hours_md(rows, db):
         sel = sorted(sel, key=lambda r: (-(_num(r[col]) or -1), r["dataset_id"]))
         if not sel:
             continue
-        lines += [f"## {title}", "", "| Dataset | Hours | Licence tier | On the lab storage | Basis | Languages | Speakers per session | Domain | Recording setup |",
+        lines += [f"## {title}", "", "| Dataset | Hours | Licence | On the lab storage | Basis | Languages | Speakers per session | Domain | Recording setup |",
                   "|---|---|---|---|---|---|---|---|---|"]
         for r in sel:
             h = _num(r[col])
@@ -260,7 +272,8 @@ def usable_hours_md(rows, db):
                 hs = "—"
             ex = [(r[c] or "—").replace(";", ", ").replace("_", " ") if c != "languages" else (r[c] or "—").replace(";", ", ")
                   for c in ("languages", "speakers_per_session", "domain", "recording_setup")]
-            lines.append(f"| `{r['dataset_id']}` | {hs} | {r['license_tier']} | {r['on_lab_storage']} | {r['basis']} | " + " | ".join(ex) + " |")
+            lines.append(f"| `{r['dataset_id']}` | {hs} | {LICENCE_LABEL.get(r['license'], r['license']) or '—'} | {r['on_lab_storage']} | {r['basis']} | "
+                         + " | ".join(ex) + " |")
         lines.append("")
     return "\n".join(lines)
 
