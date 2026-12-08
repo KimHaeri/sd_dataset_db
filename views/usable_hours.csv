@@ -34,7 +34,6 @@ icsi,ICSI Meeting Corpus,train,train,yes,70.00,,,reported,CC-BY-4.0,eng,3-10,mee
 imda_nsc_conversational,"IMDA National Speech Corpus (NSC), conversational part (Part 3)",train,train,no,,,,no hours recorded,LicenseRef-Singapore-Open-Data-1.0,eng,2,conversation,close_talk;far_field_single;telephone_channel
 indic_diarbench,Indic DiarBench,eval,eval,no,,,,no hours recorded,CC-BY-4.0,mul,,mixed,remote_call;far_field_single;broadcast_mix
 kallaama,"Kallaama (Wolof, Pulaar, Sereer)",train,train,yes,125.00,,,reported,CC-BY-4.0,wol;fuc;srr,,mixed,
-kenya_ph_dialogue,Kenya/Philippines English Dialogue (Reord-AI),train,train,yes,68.53,,,measured,CC-BY-4.0,eng,2,conversation,remote_call
 libricss,LibriCSS,eval,eval,no,,10.00,,reported,none_stated,eng,8,simulated,far_field_array
 librispeech_meetings_sim,synth-librispeech-meetings,train,train,yes,1004.33,,,derived: used conditions' share of sessions,,eng,3-8,simulated,
 mixer6,Mixer 6 Speech,eval,licensed_internal,yes,,233.13,,measured: each session once,LicenseRef-LDC-member-or-nonmember,eng,2,interview;telephone,close_talk;far_field_array;telephone_channel
