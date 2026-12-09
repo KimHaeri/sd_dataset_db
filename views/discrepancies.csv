@@ -19,6 +19,8 @@ aishell4,n_speakers_reported vs n_speakers_measured,reported_vs_measured,60,see 
 ami,license_spdx,conflicting,CC-BY-4.0,user,CC-BY-NC-SA-2.5,primary,LICENCE.txt in the AMI Manual Annotations release 1.7 (lab copy; file dated 2006),
 ami,license_spdx,superseded,CC-BY-4.0,user,conflicting,primary,ami/license_spdx/02 (official page) and ami/license_spdx/03 (release 1.7 LICENCE.txt),Neither source says it replaces the other; the maintainer decides
 ami,license_tier,superseded,train,user,hold,primary,ami/license_spdx/02 and ami/license_spdx/03,"hold until the maintainer decides which licence applies to the copy we hold; train if CC BY 4.0, eval if CC BY-NC-SA 2.5"
+annomi,license_tier,superseded,excluded,user,hold,primary,HTTP API https://api.github.com/repos/uccollab/AnnoMI,Tier from the licence alone; the other values of this row are still survey leads
+annomi,license_tier,superseded,excluded,user,hold,primary,https://github.com/uccollab/AnnoMI,"Hold (no_licence): Neither the repo nor its README gives a licence for the transcripts or the recordings; keep on hold unless the authors state terms. Audio: The audio is taken from third-party demonstration videos (`video_url` column, timestamps ""w.r.t the original video""), so rights stay with the video owners, not the uploader."
 aphasiabank,license_tier,superseded,eval,primary,hold,primary,https://talkbank.org/0share/rules.html,
 aphasiabank,usable_as,superseded,eval,primary,hold,primary,https://talkbank.org/0share/rules.html,Follows from the licence and the rules; not a separate maintainer decision
 aphasiabank_english_protocol_data,license_tier,superseded,eval,primary,hold,primary,https://talkbank.org/0share/rules.html,Tier from the licence alone; the other values of this row are still survey leads

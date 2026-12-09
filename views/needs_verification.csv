@@ -1,5 +1,4 @@
 dataset_id,field,value,source_type,evidence_id,checked_on
-annomi,turn_source,provided_segments,secondary,annomi/turn_source/01,2026-11-04
 aphasiabank_english_protocol_data,turn_source,provided_segments,secondary,aphasiabank_english_protocol_data/turn_source/01,2026-11-04
 appen_us_english_smartphone_conversation,turn_source,provided_segments,secondary,appen_us_english_smartphone_conversation/turn_source/01,2026-11-04
 arabic_cts_levantine_fisher_training_dat,turn_source,both,secondary,arabic_cts_levantine_fisher_training_dat/turn_source/01,2026-11-04
