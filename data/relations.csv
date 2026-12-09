@@ -1,4 +1,5 @@
 dataset_id,relation,other_dataset_id,source_ref,note
+aida_ukrainian_broadcast_and_telephone_s,shares_recordings_with,multi_language_conversational_telephone,https://catalog.ldc.upenn.edu/LDC2023S01,The CTS recordings are also contained in Multi-Language Conversational Telephone Speech 2011 - Slavic Group (LDC2016S11); count them once
 aphasiabank_english_protocol_data,subset_of,aphasiabank,directory listing of the lab's shared corpus storage,The lab copy of AphasiaBank holds English Aphasia and Control (protocol) directories
 aphasiabank_group_therapy_sessions,subset_of,aphasiabank,directory listing of the lab's shared corpus storage,The lab copy of AphasiaBank holds the English Group directory
 bengali_speaker_diarization_dataset_weak,possibly_same_as,bengali_loop_diar,https://huggingface.co/datasets/AdilShamim8/Bengali-Speaker-Diarization_dataset,Same Hugging Face repository entered twice by the survey

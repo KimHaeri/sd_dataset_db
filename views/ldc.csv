@@ -1,5 +1,5 @@
 dataset_id,name,catalogue_ids,check_level,usable_as,on_lab_storage,hours_reported,hours_basis,hours_as_found,languages,domain,turn_source,source_url
-aida_ukrainian_broadcast_and_telephone_s,AIDA Ukrainian Broadcast and Telephone Speech Audio and Transcripts,LDC2023S01,licence checked,,unknown,156,"catalogue, approximate",~156 (CTS + BN),,,provided_segments,https://catalog.ldc.upenn.edu/LDC2023S01
+aida_ukrainian_broadcast_and_telephone_s,AIDA Ukrainian Broadcast and Telephone Speech Audio and Transcripts,LDC2023S01,licence checked,,unknown,156,"catalogue, approximate",~156 (CTS + BN),ukr,,both,https://catalog.ldc.upenn.edu/LDC2023S01
 annodifp_cts_audio_and_transcripts,AnnoDIFP CTS Audio and Transcripts,LDC2025S10,licence checked,,unknown,242.52,"catalogue, approximate",~242.52,,,,https://catalog.ldc.upenn.edu/LDC2025S10
 annodifp_session_audio_and_transcripts,AnnoDIFP Session Audio and Transcripts,LDC2025S06,licence checked,,unknown,438.34,"catalogue, approximate",~438.34,,,,https://catalog.ldc.upenn.edu/LDC2025S06
 arabic_cts_levantine_fisher_training_dat,Arabic CTS Levantine Fisher Training Data Set 3,LDC2005S07,licence checked,,unknown,50,"catalogue, approximate",~50,,,both,https://catalog.ldc.upenn.edu/LDC2005S07

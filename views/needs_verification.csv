@@ -1,6 +1,5 @@
 dataset_id,field,value,source_type,evidence_id,checked_on
 acp_filtered_conversations,turn_source,provided_segments,secondary,acp_filtered_conversations/turn_source/01,2026-11-04
-aida_ukrainian_broadcast_and_telephone_s,turn_source,provided_segments,secondary,aida_ukrainian_broadcast_and_telephone_s/turn_source/01,2026-11-04
 ailla_aggregate,license_spdx,unknown,secondary,ailla_aggregate/license_spdx/01,2026-11-04
 allies,turn_source,provided_segments,secondary,allies/turn_source/01,2026-11-04
 annomi,turn_source,provided_segments,secondary,annomi/turn_source/01,2026-11-04

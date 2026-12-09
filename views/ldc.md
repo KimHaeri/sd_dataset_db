@@ -76,7 +76,7 @@ The licence line and the hours were checked on the catalogue page (hours on 2026
 | [Multi-Language Conversational Telephone Speech 2011 -- Slavic Group](https://catalog.ldc.upenn.edu/LDC2016S11) | LDC2016S11 | — | 180 | catalogue, approximate | close_talk_vad | — |
 | [GALE Phase 4 Chinese Broadcast Conversation Speech](https://catalog.ldc.upenn.edu/LDC2016S03) | LDC2016S03 | — | 172 | catalogue, approximate | provided_segments | — |
 | [Multi-Language Conversational Telephone Speech 2014 - French Group](https://catalog.ldc.upenn.edu/LDC2026S14) | LDC2026S14 | — | 156.80 | catalogue, approximate | close_talk_vad | — |
-| [AIDA Ukrainian Broadcast and Telephone Speech Audio and Transcripts](https://catalog.ldc.upenn.edu/LDC2023S01) | LDC2023S01 | — | 156 | catalogue, approximate | provided_segments | — |
+| [AIDA Ukrainian Broadcast and Telephone Speech Audio and Transcripts](https://catalog.ldc.upenn.edu/LDC2023S01) | LDC2023S01 | — | 156 | catalogue, approximate | both | ukr |
 | [Nautilus Speaker Characterization](https://catalog.ldc.upenn.edu/LDC2018S17) | LDC2018S17 | — | 155 | catalogue, approximate | both | — |
 | [HKUST Mandarin Telephone Speech Part 1 (LDC2005S15 + LDC2005T32)](https://catalog.ldc.upenn.edu/LDC2005S15) | LDC2005S15 | — | 149 | catalogue, approximate | both | — |
 | [KASET - Kurmanji and Sorani Kurdish Speech and Transcripts](https://catalog.ldc.upenn.edu/LDC2024S01) | LDC2024S01 | — | 147 | catalogue, approximate | both | — |
