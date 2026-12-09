@@ -1,6 +1,7 @@
 dataset_id,field,kind,datasets_value,datasets_source_type,other_value,other_source_type,other_source_ref,note
 aalto_dsp_course_conversation_corpus,license_spdx,superseded,LicenseRef-custom-research-only,user,LicenseRef-other,secondary,https://www.kielipankki.fi/corpora/dspcon/,Copied by a survey search from the page it opened; not re-checked
 aalto_dsp_course_conversation_corpus,license_tier,superseded,eval,user,hold,user,"META-SHARE metadata of the resource (Distribution and Licence info), as pasted by the maintainer","NonCommercial and no redistribution: not train; eval under the current rules expects redistribution to be allowed, so held until the maintainer decides between eval and licensed_internal"
+aalto_dsp_course_conversation_corpus,turn_source,superseded,both,user,provided_segments,secondary,https://www.kielipankki.fi/corpora/dspcon/,Copied by a survey search from the page it opened; not re-checked
 acp_filtered_conversations,license_spdx,superseded,none_stated,primary,LicenseRef-other,primary,HTTP API https://huggingface.co/api/datasets/omzugo/acp-corpus-filtered,
 aihub_child_counsel,license_spdx,superseded,LicenseRef-proprietary-restricted,primary,conflicting,primary,HTTP API https://huggingface.co/api/datasets/ironDong/Children_Counsel,"Relabelled primary on 2026-11-08: published metadata, not a measurement."
 aihub_child_counsel,license_tier,superseded,excluded,primary,hold,primary,https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&dataSetSn=71680,
