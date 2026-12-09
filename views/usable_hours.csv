@@ -26,7 +26,7 @@ fearless_steps_challenge,"Fearless Steps Challenge corpus (Apollo, FS-1 to FS-4)
 fisher_english_part1,Fisher English Training Speech Part 1,eval,licensed_internal,yes,,984.00,,reported,LicenseRef-LDC-member-or-nonmember,eng,2,telephone,telephone_channel
 fisher_english_part2,"Fisher English Training Part 2, Speech",eval,licensed_internal,yes,,975.00,,reported,LicenseRef-LDC-member-or-nonmember,eng,2,telephone,telephone_channel
 fisher_spanish,Fisher Spanish Speech,eval,licensed_internal,yes,,163.00,,reported,LicenseRef-LDC-member-or-nonmember,spa,2,telephone,telephone_channel
-harper_valley_bank,Gridspace-Stanford Harper Valley speech dataset,train_split,train,yes,,,,no hours recorded,CC-BY-4.0,eng,2,telephone,telephone_channel
+harper_valley_bank,Gridspace-Stanford Harper Valley speech dataset,train_split,train,yes,,,23.94,reported total; split hours not recorded,CC-BY-4.0,eng,2,telephone,telephone_channel
 hcrc_maptask,HCRC Map Task Corpus,eval,eval,yes,,14.31,,measured,CC-BY-NC-SA-2.5,eng,2,conversation,close_talk
 hub5_2000_eng,2000 HUB5 English Evaluation Speech and Transcripts,eval,licensed_internal,yes,,11.00,,reported,LicenseRef-LDC-member-or-nonmember,eng,,telephone,telephone_channel
 icsi,ICSI Meeting Corpus,train,train,yes,70.00,,,reported,CC-BY-4.0,eng,3-10,meeting,close_talk
