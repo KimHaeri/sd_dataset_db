@@ -111,11 +111,18 @@ def discrepancies(db):
 WORKFLOW_DEFAULTS = {("collection_status", "candidate"), ("status_reason_codes", "unexamined")}
 
 
+def unusable(d):
+    """A dataset the licence or a decision rules out: its turn source needs no checking."""
+    return d["license_tier"] == "excluded" or d["collection_status"] == "excluded" or d["usable_as"] == "not_used"
+
+
 def needs_verification(db):
+    out = {d["dataset_id"] for d in db["datasets"][1] if unusable(d)}
     return [{"dataset_id": e["dataset_id"], "field": e["field"], "value": e["value"], "source_type": e["source_type"],
              "evidence_id": e["evidence_id"], "checked_on": e["checked_on"]}
             for e in db["evidence"][1] if e["is_canonical"] == "true" and e["source_type"] in ("seed", "secondary")
-            and not (e["source_type"] == "secondary" and (e["field"], e["value"]) in WORKFLOW_DEFAULTS)]
+            and not (e["source_type"] == "secondary" and (e["field"], e["value"]) in WORKFLOW_DEFAULTS)
+            and not (e["field"] == "turn_source" and e["dataset_id"] in out)]
 
 
 HOURS_COLS = ["dataset_id", "name", "usable_as", "license_tier", "on_lab_storage", "train_hours", "eval_hours",
