@@ -29,7 +29,6 @@ fisher_spanish,Fisher Spanish Speech,eval,licensed_internal,yes,,163.00,,reporte
 harper_valley_bank,Gridspace-Stanford Harper Valley speech dataset,train_split,train,yes,,,,no hours recorded,CC-BY-4.0,eng,2,telephone,telephone_channel
 hcrc_maptask,HCRC Map Task Corpus,eval,eval,yes,,14.31,,measured,CC-BY-NC-SA-2.5,eng,2,conversation,close_talk
 hub5_2000_eng,2000 HUB5 English Evaluation Speech and Transcripts,eval,licensed_internal,yes,,11.00,,reported,LicenseRef-LDC-member-or-nonmember,eng,,telephone,telephone_channel
-humyn_indic_multispeaker,Indic High-Fidelity MultiSpeaker ASR (Humyn Labs),train,train,yes,8.35,,,measured,CC-BY-4.0,asm;ben;bho;hne;bgc;mar;tel;guj;pan;hin;kan;tam;mal,2,conversation,
 icsi,ICSI Meeting Corpus,train,train,yes,70.00,,,reported,CC-BY-4.0,eng,3-10,meeting,close_talk
 imda_nsc_conversational,"IMDA National Speech Corpus (NSC), conversational part (Part 3)",train,train,no,,,,no hours recorded,LicenseRef-Singapore-Open-Data-1.0,eng,2,conversation,close_talk;far_field_single;telephone_channel
 indic_diarbench,Indic DiarBench,eval,eval,no,,,,no hours recorded,CC-BY-4.0,mul,,mixed,remote_call;far_field_single;broadcast_mix
@@ -40,7 +39,6 @@ mixer6,Mixer 6 Speech,eval,licensed_internal,yes,,233.13,,measured: each session
 mixer6_chime8,Mixer 6 - CHiME 8 Transcribed Calls and Interviews,eval_splits_only,licensed_internal,yes,,,,reported total; split hours not recorded,LicenseRef-LDC-member-or-nonmember,eng,2,interview;telephone,close_talk;far_field_array
 msdwild,MSDWild,eval,eval,no,,80.05,,reported,LicenseRef-custom-research-only,mul,2-10,web_video,broadcast_mix
 msp_conversation,MSP-Conversation,eval,licensed_internal,yes,,59.55,,reported,LicenseRef-custom-research-only,,1-5,podcast,broadcast_mix
-multi_tpc,Multi-TPC (three-party conversations),train,train,yes,4.71,,,measured: each session once,CC-BY-4.0,eng,3,conversation,close_talk
 nb_samtale,NB Samtale (Norwegian Conversation Speech Corpus),train,train,yes,24.00,,,reported,CC0-1.0,nor,,podcast,broadcast_mix
 notsofar1,NOTSOFAR-1,train_split,train,yes,11.14,11.78,,derived: total minus train split,CC-BY-4.0,eng,4-8,meeting,close_talk;far_field_array;far_field_single
 npsc,Norwegian Parliamentary Speech Corpus (NPSC),train_split,train,yes,112.55,27.78,,split hours,CC0-1.0,nor,,meeting,broadcast_mix
